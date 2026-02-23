@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BookCrawler.API/BookCrawler.API.csproj" />
+  <Project Path="BookCrawler.Application/BookCrawler.Application.csproj" />
+  <Project Path="BookCrawler.Domain/BookCrawler.Domain.csproj" />
+  <Project Path="BookCrawler.Infrastructure/BookCrawler.Infrastructure.csproj" />
+</Solution>
